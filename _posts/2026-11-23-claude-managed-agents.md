@@ -6,7 +6,7 @@ permalink: /2026/11/24/claude-managed-agents.html
 tags:  claude, managed-agents, agents
 ---
 
-For teams getting started with long running, stateful agents, a managed solution is the fastest route from prototype to production. This post covers Claude Managed Agents (CMA), the first one I have put through its paces. There will likely be follow-up posts on alternate solutions in this space.
+For teams getting started with long-running, stateful agents, a managed solution is the fastest route from prototype to production. This post covers Claude Managed Agents (CMA), the first one I have put through its paces. There will likely be follow-up posts on alternate solutions in this space.
 
 ## One post, three goals
 
