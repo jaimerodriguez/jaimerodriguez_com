@@ -2,6 +2,16 @@ title: AI Engineering Scratch Pad
 description: >-
   Musings and technical notes from a software engineer going AI native.
 url: "https://jaimerodriguez.github.io"
+
+# Build dates in Pacific time. Without this, GitHub Pages builds in UTC and
+# posts timestamped in the evening roll over to the next day (URL and date).
+timezone: America/Los_Angeles
+
+# Repo housekeeping files that should not be published.
+exclude:
+  - CHANGELOG.md
+  - Gemfile
+  - Gemfile.lock
 #baseurl: "jaimerodriguez_com"
 #repository: jaimerodriguez/jaimerodriguez_com
 
